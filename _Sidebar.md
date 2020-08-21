@@ -2,4 +2,4 @@
 
 ###  
   - pi dev setting
-    - [mac]((https://github.com/bhaptics/wikis/wiki/pi-dev-setting)
+    - [mac](https://github.com/bhaptics/wikis/wiki/pi-dev-setting)
