@@ -14,7 +14,7 @@ from terminal
 ```
   touch /Volumes/boot/ssh
 ```
-### 2-1. add wifi info (it's optional. works for 5g. others not always works as you expected)
+### 2-1. add wifi info (works for 5g. others not always works as you expected)
 from 
 ```
   cd /Volumes/boot
@@ -41,6 +41,23 @@ ssh pi@raspberrypi.local
 ### 3-1. if error
 remove relevant line (starts with raspberrypi.local) from ~/.ssh/known_hosts
 ![](https://user-images.githubusercontent.com/16329817/90855970-d62ec400-e3bb-11ea-96b5-1e3d73c95068.png)
-
+### 3-2. if wifi not works
+goto system preferences > sharing > internet sharing.  
+turn on your ethernet device.  
+then connect pi to mac via ethernet cable (lan cable). 
+![](https://user-images.githubusercontent.com/16329817/90856278-90263000-e3bc-11ea-9460-c36ed789012b.png)
+### 4. update
+change serial option
+```
+sudo raspi-config
+```
+![](https://user-images.githubusercontent.com/16329817/90856764-a4b6f800-e3bd-11ea-96de-753c649a4cfe.png)
+![](https://user-images.githubusercontent.com/16329817/90856771-a8e31580-e3bd-11ea-854d-b5bdacf55ef5.png)
+![](https://user-images.githubusercontent.com/16329817/90856780-ad0f3300-e3bd-11ea-96e1-0ce196a13c72.png)
+![](https://user-images.githubusercontent.com/16329817/90856785-b00a2380-e3bd-11ea-9367-46c6e5642854.png)
+```
+sudo apt-get update -y
+sudo apt-get upgrade -y
+```
 ### refs
   - [headless raspberry pi 4 ssh wifi setup (mac + windows)](https://desertbot.io/blog/headless-raspberry-pi-4-ssh-wifi-setup)
