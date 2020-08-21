@@ -1,7 +1,4 @@
 ## table of contents
 
-###  serial-device
-  - dev setting
-    - mac  
-      - [burn image on to micro sd](https://github.com/bhaptics/wikis.wiki.git)  
-    - win 
+###  
+  - [pi dev setting](https://github.com/bhaptics/wikis/wiki/pi-dev-setting)
