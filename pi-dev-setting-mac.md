@@ -1,6 +1,10 @@
-### prerequisite
-  - [Balena Etcher](https://www.balena.io/etcher/)
-  - [Raspberry Pi OS](https://www.raspberrypi.org/downloads/)
-  - Raspberry Pi
-  - Micro Sdcard
-  - USB to TTL Serial Cable
+## prerequisite
+  - [balena etcher](https://www.balena.io/etcher/)
+  - [raspberry pi os](https://www.raspberrypi.org/downloads/)
+  - raspberry pi
+  - micro sdcard
+  - usb to ttl serial cable
+
+
+###
+  - burn os image onto sdcard
