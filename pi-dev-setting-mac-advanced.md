@@ -13,3 +13,4 @@
 [file sharing](https://gitlab.com/bhaptics/serial-device/-/wikis/dev/2.-file-sharing-to-use-ide-on-mac)
 
 [netatalk](https://pimylifeup.com/raspberry-pi-afp/)
+[fix](https://www.raspberrypi.org/forums/viewtopic.php?t=243785)
